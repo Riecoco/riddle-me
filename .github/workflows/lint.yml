@@ -1,0 +1,15 @@
+name: Lint skills
+
+on: [push]
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - run: node scripts/lint.mjs riddle-me
+      - run: echo $?
+      - run: node scripts/lint.mjs riddle-me-this
+      - run: echo $?
