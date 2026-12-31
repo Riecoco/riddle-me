@@ -13,7 +13,7 @@ RiddleMe teaches. This skill only tests. It checks whether one gap from an earli
 
 ## 1. Which gap
 
-The gap comes from the arguments, the scheduled reminder that fired, or the conversation (a "Gap:" line from riddle-me). Otherwise, in Claude Code, take the most overdue one from `~/riddle-me/gaps.md`; if none is due, say when the next one is and stop. Unclear? Ask one line: "Which gap should I check?"
+The gap comes from the arguments, the scheduled reminder that fired, or the conversation (a "Gap:" line from riddle-me). Otherwise, if `~/riddle-me/gaps.md` exists on the user's computer, take the most overdue one from it; if none is due, say when the next one is and stop. Unclear? Ask one line: "Which gap should I check?"
 
 Each gap is about logic, not code. Write down for yourself what understanding the gap means in one or two sentences before asking anything (e.g. "useState's initial value is read only on the first render, so a value that must follow a prop can't live inside useState").
 
@@ -62,11 +62,12 @@ Interval ladder: **1 day, 3 days, 1 week, 3 weeks.**
 - Passed with help or failed: back to 1 day.
 - The user came back late (the check fired days ago)? Run it anyway and use the actual gap when deciding the next step.
 
-Schedule the next check yourself and tell the user the date in one line. The user can say "stop checks for X" at any time.
+Set up the next check yourself and tell the user the date in one line. The user can say "stop checks for X" at any time.
 
-How to schedule:
-- **In Claude chat:** use the session's scheduling tool to send a reminder back into this conversation.
-- **In Claude Code:** no reminder, because riddle-me reads `~/riddle-me/gaps.md` when it starts. Update the gap's entry there, or add it: logic, step, last result, next check date, cases used. Closed? Move it to "Got it" at the bottom.
+Use the first one that fits:
+- **You can save files on the user's own computer** (not in a temporary cloud workspace): no reminder, because riddle-me reads `~/riddle-me/gaps.md` when it starts. Update the gap's entry there, or add it: logic, step, last result, next check date, cases used. Closed? Move it to "Got it" at the bottom.
+- **You have a scheduling tool that outlives this session:** send a reminder back into this conversation.
+- **Neither:** give the user the reminder text below and the date to paste it back.
 
 The reminder text must stand on its own. Include:
 - that the user asked for spaced checks of this gap
