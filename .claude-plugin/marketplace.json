@@ -1,0 +1,15 @@
+{
+  "name": "riddle-me",
+  "description": "The riddle-me coding tutor skills.",
+  "owner": {
+    "name": "Riecoco",
+    "url": "https://github.com/Riecoco"
+  },
+  "plugins": [
+    {
+      "name": "riddle-me",
+      "source": "./",
+      "description": "A coding tutor that answers your questions with better questions, plus a pop quiz to check it stuck."
+    }
+  ]
+}

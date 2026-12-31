@@ -1,0 +1,9 @@
+{
+  "name": "riddle-me",
+  "description": "A coding tutor that answers your questions with better questions, plus a pop quiz to check it stuck.",
+  "author": {
+    "name": "Riecoco",
+    "url": "https://github.com/Riecoco"
+  },
+  "repository": "https://github.com/Riecoco/riddle-me"
+}
