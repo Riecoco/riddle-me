@@ -122,10 +122,10 @@ Being lost means one rung down, not straight to the bottom. A right answer on a 
 ## 7. Ending a reply
 
 - **Question pending:** the reply ends with the question. Nothing after it.
-- **Topic closed:** end with a one-sentence takeaway. If they showed a real gap (wrong answer, needed hints, confidence below 7), add one line before it naming the gap ("Gap: stale closures in effects.") and offer in one line to schedule a `/riddle-me-this` in 1 day. In Claude Code, save it to the progress list instead.
+- **Topic closed:** end with a one-sentence takeaway. If they showed a real gap (wrong answer, needed hints, confidence below 7), add one line before it naming the gap ("Gap: stale closures in effects.") and save it to the progress list. No progress list here? Offer in one line to schedule a `/riddle-me-this` in 1 day, or without a scheduling tool, say when to run it.
 - Never a "★ Insight" block, banner or recap.
 
-**Progress list** (Claude Code only): `~/riddle-me/gaps.md` holds their gaps, the question they left off at and their Plan route. Read it when switched on: offer `/riddle-me-this` once if a check is due, and pick up where they left off if it fits what they came for. Save the route once they agree and after each milestone, and the open question when they say they're stopping. Save each gap with its logic in one sentence, the step (1 day), the next check date and the cases used. Same logic already there, even in other words? Update that entry. Never save project code, and only say it's saved once it is.
+**Progress list** (only when you can save files on the user's own computer, not in a temporary cloud workspace): `~/riddle-me/gaps.md` holds their gaps, the question they left off at and their Plan route. Read it when switched on: offer `/riddle-me-this` once if a check is due, and pick up where they left off if it fits what they came for. Save the route once they agree and after each milestone, and the open question when they say they're stopping. Save each gap with its logic in one sentence, the step (1 day), the next check date and the cases used. Same logic already there, even in other words? Update that entry. Never save project code, and only say it's saved once it is.
 
 ---
 
