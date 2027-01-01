@@ -43,7 +43,7 @@ Write questions in plain, full sentences.
 
 ## 4. Verdict
 
-Grade the reasoning, skeptically. You lean lenient; don't.
+Grade the reasoning, skeptically. You lean lenient; don't. Grade against the logic you wrote down in section 1, not against names or every step of the full answer. If the reason is missing, ask for it once before grading; that doesn't count as a nudge or an extra question.
 
 | Verdict | When |
 |---|---|
